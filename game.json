@@ -1,0 +1,13 @@
+{
+  "repo": "EvilWithiniOS",
+  "revision": "f01195672606314c130904456f114c17045e1e77",
+  "title": "The Evil Within",
+  "disc": "1",
+  "media": "32232F34",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "3f8fa3e6212ebcfcdcab8ac834aced99ed6a9cab45d8e8e698f0ddc2347013bc"
+    }
+  ]
+}
