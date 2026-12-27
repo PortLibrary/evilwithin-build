@@ -27,7 +27,7 @@ Other revisions are refused, because the file is checked by SHA-256.
 4. **Start the build.** In your copy, open **Releases** and edit the `game-input` draft. Attach `default.xex` in the **Attach binaries** box and wait until the upload has finished. Then choose **Publish release**. The build starts by itself.
 5. **Download your IPA.** Open **Actions → 2. Build unsigned IPA**, select the finished run and download **unsigned-ipa** under **Artifacts** within three days. Unzip it once.
 
-Our builds of these ports take about one to three minutes once GitHub has a Mac free. There can be a queue. macOS runners use up the included Actions allowance faster than Linux ones, so check your [Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions) first.
+Our own build took about seven minutes. GitHub can make you wait for a free Mac first; if the run fails with "not acquired by Runner", choose **Re-run jobs**. macOS runners use up the included Actions allowance faster than Linux ones, so check your [Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions) first.
 
 ## Install and play
 
